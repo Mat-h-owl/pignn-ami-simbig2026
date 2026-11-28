@@ -1,0 +1,11 @@
+{
+  "Stage 1 — QSTS real + Topología per-fase": 34.55,
+  "Stage 1d — Grafo per-fase": 0.02,
+  "Stage 1e — Features temporales": 0.09,
+  "Stage 2 — Snapshots": 4.01,
+  "Stage 3 — Split cronológico": 4.03,
+  "Stage 4 — Z-score": 3.4,
+  "Stage 5 — Máscaras grupo-medidor": 3.11,
+  "Stage 6 — Validación": 2.22,
+  "total": 51.43
+}

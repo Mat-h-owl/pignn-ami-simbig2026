@@ -1,0 +1,1670 @@
+{
+  "0": {
+    "bus": "150",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "1": {
+    "bus": "150",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "2": {
+    "bus": "150",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "3": {
+    "bus": "150r",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "4": {
+    "bus": "150r",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "5": {
+    "bus": "150r",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "6": {
+    "bus": "149",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "7": {
+    "bus": "149",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "8": {
+    "bus": "149",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "9": {
+    "bus": "1",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "10": {
+    "bus": "1",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "11": {
+    "bus": "1",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "12": {
+    "bus": "2",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "13": {
+    "bus": "3",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "14": {
+    "bus": "7",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "15": {
+    "bus": "7",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": true
+  },
+  "16": {
+    "bus": "7",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "17": {
+    "bus": "4",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "18": {
+    "bus": "5",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "19": {
+    "bus": "6",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "20": {
+    "bus": "8",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "21": {
+    "bus": "8",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "22": {
+    "bus": "8",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "23": {
+    "bus": "12",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "24": {
+    "bus": "9",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "25": {
+    "bus": "13",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "26": {
+    "bus": "13",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "27": {
+    "bus": "13",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "28": {
+    "bus": "9r",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "29": {
+    "bus": "14",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "30": {
+    "bus": "34",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "31": {
+    "bus": "18",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "32": {
+    "bus": "18",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "33": {
+    "bus": "18",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "34": {
+    "bus": "11",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "35": {
+    "bus": "10",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "36": {
+    "bus": "15",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "37": {
+    "bus": "16",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "38": {
+    "bus": "17",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "39": {
+    "bus": "19",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "40": {
+    "bus": "21",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "41": {
+    "bus": "21",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "42": {
+    "bus": "21",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "43": {
+    "bus": "20",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "44": {
+    "bus": "22",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "45": {
+    "bus": "23",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "46": {
+    "bus": "23",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "47": {
+    "bus": "23",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "48": {
+    "bus": "24",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "49": {
+    "bus": "25",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "50": {
+    "bus": "25",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "51": {
+    "bus": "25",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "52": {
+    "bus": "25r",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "53": {
+    "bus": "25r",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "54": {
+    "bus": "26",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "55": {
+    "bus": "26",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "56": {
+    "bus": "28",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "57": {
+    "bus": "28",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "58": {
+    "bus": "28",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "59": {
+    "bus": "27",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "60": {
+    "bus": "27",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "61": {
+    "bus": "31",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "62": {
+    "bus": "33",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "63": {
+    "bus": "29",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "64": {
+    "bus": "29",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": true
+  },
+  "65": {
+    "bus": "29",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "66": {
+    "bus": "30",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "67": {
+    "bus": "30",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "68": {
+    "bus": "30",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "69": {
+    "bus": "250",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "70": {
+    "bus": "250",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "71": {
+    "bus": "250",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "72": {
+    "bus": "32",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "73": {
+    "bus": "35",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "74": {
+    "bus": "35",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "75": {
+    "bus": "35",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "76": {
+    "bus": "36",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "77": {
+    "bus": "36",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "78": {
+    "bus": "40",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "79": {
+    "bus": "40",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "80": {
+    "bus": "40",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "81": {
+    "bus": "37",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "82": {
+    "bus": "38",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "83": {
+    "bus": "39",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "84": {
+    "bus": "41",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "85": {
+    "bus": "42",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "86": {
+    "bus": "42",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "87": {
+    "bus": "42",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "88": {
+    "bus": "43",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "89": {
+    "bus": "44",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "90": {
+    "bus": "44",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "91": {
+    "bus": "44",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "92": {
+    "bus": "45",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "93": {
+    "bus": "47",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "94": {
+    "bus": "47",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "95": {
+    "bus": "47",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "96": {
+    "bus": "46",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "97": {
+    "bus": "48",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "98": {
+    "bus": "48",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "99": {
+    "bus": "48",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "100": {
+    "bus": "49",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "101": {
+    "bus": "49",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": true
+  },
+  "102": {
+    "bus": "49",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": true
+  },
+  "103": {
+    "bus": "50",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "104": {
+    "bus": "50",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "105": {
+    "bus": "50",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "106": {
+    "bus": "51",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "107": {
+    "bus": "51",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "108": {
+    "bus": "51",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "109": {
+    "bus": "151",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "110": {
+    "bus": "151",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "111": {
+    "bus": "151",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "112": {
+    "bus": "52",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "113": {
+    "bus": "52",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "114": {
+    "bus": "52",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "115": {
+    "bus": "53",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "116": {
+    "bus": "53",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "117": {
+    "bus": "53",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "118": {
+    "bus": "54",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "119": {
+    "bus": "54",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "120": {
+    "bus": "54",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "121": {
+    "bus": "55",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "122": {
+    "bus": "55",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": true
+  },
+  "123": {
+    "bus": "55",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "124": {
+    "bus": "57",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "125": {
+    "bus": "57",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "126": {
+    "bus": "57",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "127": {
+    "bus": "56",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "128": {
+    "bus": "56",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "129": {
+    "bus": "56",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "130": {
+    "bus": "58",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "131": {
+    "bus": "60",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "132": {
+    "bus": "60",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "133": {
+    "bus": "60",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "134": {
+    "bus": "59",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "135": {
+    "bus": "61",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "136": {
+    "bus": "61",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "137": {
+    "bus": "61",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "138": {
+    "bus": "62",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "139": {
+    "bus": "62",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "140": {
+    "bus": "62",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "141": {
+    "bus": "63",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "142": {
+    "bus": "63",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": true
+  },
+  "143": {
+    "bus": "63",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "144": {
+    "bus": "64",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "145": {
+    "bus": "64",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "146": {
+    "bus": "64",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "147": {
+    "bus": "65",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "148": {
+    "bus": "65",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "149": {
+    "bus": "65",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "150": {
+    "bus": "66",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "151": {
+    "bus": "66",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "152": {
+    "bus": "66",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "153": {
+    "bus": "67",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "154": {
+    "bus": "67",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "155": {
+    "bus": "67",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "156": {
+    "bus": "68",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "157": {
+    "bus": "72",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "158": {
+    "bus": "72",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "159": {
+    "bus": "72",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "160": {
+    "bus": "97",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "161": {
+    "bus": "97",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "162": {
+    "bus": "97",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "163": {
+    "bus": "69",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "164": {
+    "bus": "70",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "165": {
+    "bus": "71",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "166": {
+    "bus": "73",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "167": {
+    "bus": "76",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "168": {
+    "bus": "76",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "169": {
+    "bus": "76",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "170": {
+    "bus": "74",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "171": {
+    "bus": "75",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "172": {
+    "bus": "77",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "173": {
+    "bus": "77",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "174": {
+    "bus": "77",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "175": {
+    "bus": "86",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "176": {
+    "bus": "86",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "177": {
+    "bus": "86",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "178": {
+    "bus": "78",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "179": {
+    "bus": "78",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "180": {
+    "bus": "78",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "181": {
+    "bus": "79",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "182": {
+    "bus": "79",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "183": {
+    "bus": "79",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "184": {
+    "bus": "80",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": true
+  },
+  "185": {
+    "bus": "80",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": true
+  },
+  "186": {
+    "bus": "80",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "187": {
+    "bus": "81",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "188": {
+    "bus": "81",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "189": {
+    "bus": "81",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "190": {
+    "bus": "82",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "191": {
+    "bus": "82",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "192": {
+    "bus": "82",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "193": {
+    "bus": "84",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "194": {
+    "bus": "83",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "195": {
+    "bus": "83",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "196": {
+    "bus": "83",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "197": {
+    "bus": "85",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "198": {
+    "bus": "87",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": true
+  },
+  "199": {
+    "bus": "87",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": true
+  },
+  "200": {
+    "bus": "87",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": true
+  },
+  "201": {
+    "bus": "88",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "202": {
+    "bus": "89",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "203": {
+    "bus": "89",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "204": {
+    "bus": "89",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "205": {
+    "bus": "90",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "206": {
+    "bus": "91",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "207": {
+    "bus": "91",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "208": {
+    "bus": "91",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "209": {
+    "bus": "92",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "210": {
+    "bus": "93",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "211": {
+    "bus": "93",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "212": {
+    "bus": "93",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "213": {
+    "bus": "94",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "214": {
+    "bus": "95",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "215": {
+    "bus": "95",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "216": {
+    "bus": "95",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "217": {
+    "bus": "96",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "218": {
+    "bus": "98",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "219": {
+    "bus": "98",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "220": {
+    "bus": "98",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "221": {
+    "bus": "99",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "222": {
+    "bus": "99",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "223": {
+    "bus": "99",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "224": {
+    "bus": "100",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "225": {
+    "bus": "100",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "226": {
+    "bus": "100",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "227": {
+    "bus": "450",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "228": {
+    "bus": "450",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "229": {
+    "bus": "450",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "230": {
+    "bus": "197",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "231": {
+    "bus": "197",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "232": {
+    "bus": "197",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "233": {
+    "bus": "101",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "234": {
+    "bus": "101",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "235": {
+    "bus": "101",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "236": {
+    "bus": "102",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "237": {
+    "bus": "105",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "238": {
+    "bus": "105",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "239": {
+    "bus": "105",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "240": {
+    "bus": "103",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "241": {
+    "bus": "104",
+    "phase": "C",
+    "has_load": true,
+    "has_pv": false
+  },
+  "242": {
+    "bus": "106",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "243": {
+    "bus": "108",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "244": {
+    "bus": "108",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "245": {
+    "bus": "108",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "246": {
+    "bus": "107",
+    "phase": "B",
+    "has_load": true,
+    "has_pv": false
+  },
+  "247": {
+    "bus": "109",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "248": {
+    "bus": "300",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "249": {
+    "bus": "300",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "250": {
+    "bus": "300",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "251": {
+    "bus": "110",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "252": {
+    "bus": "111",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "253": {
+    "bus": "112",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "254": {
+    "bus": "113",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": true
+  },
+  "255": {
+    "bus": "114",
+    "phase": "A",
+    "has_load": true,
+    "has_pv": false
+  },
+  "256": {
+    "bus": "135",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "257": {
+    "bus": "135",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "258": {
+    "bus": "135",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "259": {
+    "bus": "152",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "260": {
+    "bus": "152",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "261": {
+    "bus": "152",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "262": {
+    "bus": "160r",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "263": {
+    "bus": "160r",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "264": {
+    "bus": "160r",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "265": {
+    "bus": "160",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "266": {
+    "bus": "160",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "267": {
+    "bus": "160",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "268": {
+    "bus": "61s",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "269": {
+    "bus": "61s",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "270": {
+    "bus": "61s",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "271": {
+    "bus": "300_open",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "272": {
+    "bus": "300_open",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "273": {
+    "bus": "300_open",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  },
+  "274": {
+    "bus": "94_open",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "275": {
+    "bus": "610",
+    "phase": "A",
+    "has_load": false,
+    "has_pv": false
+  },
+  "276": {
+    "bus": "610",
+    "phase": "B",
+    "has_load": false,
+    "has_pv": false
+  },
+  "277": {
+    "bus": "610",
+    "phase": "C",
+    "has_load": false,
+    "has_pv": false
+  }
+}

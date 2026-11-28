@@ -1,0 +1,23 @@
+{
+  "n_ventanas": 300,
+  "ohm_rama_trifasico": {
+    "dV_medio_pu": 0.001288785060397527,
+    "residuo_medio_pu": 0.0001678292914271122,
+    "error_relativo": 0.1302228715898872
+  },
+  "ohm_sin_acoplamiento": {
+    "dV_medio_pu": 0.001288785060397527,
+    "residuo_medio_pu": 0.0007041709776534486,
+    "error_relativo": 0.5463835664235946
+  },
+  "ohm_corriente_nodal_H2": {
+    "dV_medio_pu": 0.001288785060397527,
+    "residuo_medio_pu": 0.0012933437732535087,
+    "error_relativo": 1.0035372173344217
+  },
+  "kcl_balance_corriente": {
+    "residuo_medio_pu": 0.0007846463596345033,
+    "I_rama_media_pu": 0.14246062382695718,
+    "error_relativo": 0.005507812183860648
+  }
+}

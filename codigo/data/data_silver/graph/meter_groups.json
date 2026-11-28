@@ -1,0 +1,620 @@
+{
+  "meter_1": {
+    "bus": "1",
+    "type": "mono",
+    "phase_nodes": [
+      9
+    ]
+  },
+  "meter_10": {
+    "bus": "10",
+    "type": "mono",
+    "phase_nodes": [
+      35
+    ]
+  },
+  "meter_100": {
+    "bus": "100",
+    "type": "mono",
+    "phase_nodes": [
+      226
+    ]
+  },
+  "meter_102": {
+    "bus": "102",
+    "type": "mono",
+    "phase_nodes": [
+      236
+    ]
+  },
+  "meter_103": {
+    "bus": "103",
+    "type": "mono",
+    "phase_nodes": [
+      240
+    ]
+  },
+  "meter_104": {
+    "bus": "104",
+    "type": "mono",
+    "phase_nodes": [
+      241
+    ]
+  },
+  "meter_106": {
+    "bus": "106",
+    "type": "mono",
+    "phase_nodes": [
+      242
+    ]
+  },
+  "meter_107": {
+    "bus": "107",
+    "type": "mono",
+    "phase_nodes": [
+      246
+    ]
+  },
+  "meter_109": {
+    "bus": "109",
+    "type": "mono",
+    "phase_nodes": [
+      247
+    ]
+  },
+  "meter_11": {
+    "bus": "11",
+    "type": "mono",
+    "phase_nodes": [
+      34
+    ]
+  },
+  "meter_111": {
+    "bus": "111",
+    "type": "mono",
+    "phase_nodes": [
+      252
+    ]
+  },
+  "meter_112": {
+    "bus": "112",
+    "type": "mono",
+    "phase_nodes": [
+      253
+    ]
+  },
+  "meter_113": {
+    "bus": "113",
+    "type": "mono",
+    "phase_nodes": [
+      254
+    ]
+  },
+  "meter_114": {
+    "bus": "114",
+    "type": "mono",
+    "phase_nodes": [
+      255
+    ]
+  },
+  "meter_12": {
+    "bus": "12",
+    "type": "mono",
+    "phase_nodes": [
+      23
+    ]
+  },
+  "meter_16": {
+    "bus": "16",
+    "type": "mono",
+    "phase_nodes": [
+      37
+    ]
+  },
+  "meter_17": {
+    "bus": "17",
+    "type": "mono",
+    "phase_nodes": [
+      38
+    ]
+  },
+  "meter_19": {
+    "bus": "19",
+    "type": "mono",
+    "phase_nodes": [
+      39
+    ]
+  },
+  "meter_2": {
+    "bus": "2",
+    "type": "mono",
+    "phase_nodes": [
+      12
+    ]
+  },
+  "meter_20": {
+    "bus": "20",
+    "type": "mono",
+    "phase_nodes": [
+      43
+    ]
+  },
+  "meter_22": {
+    "bus": "22",
+    "type": "mono",
+    "phase_nodes": [
+      44
+    ]
+  },
+  "meter_24": {
+    "bus": "24",
+    "type": "mono",
+    "phase_nodes": [
+      48
+    ]
+  },
+  "meter_28": {
+    "bus": "28",
+    "type": "mono",
+    "phase_nodes": [
+      56
+    ]
+  },
+  "meter_29": {
+    "bus": "29",
+    "type": "tri",
+    "phase_nodes": [
+      63,
+      64,
+      65
+    ]
+  },
+  "meter_30": {
+    "bus": "30",
+    "type": "mono",
+    "phase_nodes": [
+      68
+    ]
+  },
+  "meter_31": {
+    "bus": "31",
+    "type": "mono",
+    "phase_nodes": [
+      61
+    ]
+  },
+  "meter_32": {
+    "bus": "32",
+    "type": "mono",
+    "phase_nodes": [
+      72
+    ]
+  },
+  "meter_33": {
+    "bus": "33",
+    "type": "mono",
+    "phase_nodes": [
+      62
+    ]
+  },
+  "meter_34": {
+    "bus": "34",
+    "type": "mono",
+    "phase_nodes": [
+      30
+    ]
+  },
+  "meter_35": {
+    "bus": "35",
+    "type": "bi",
+    "phase_nodes": [
+      73,
+      74
+    ]
+  },
+  "meter_37": {
+    "bus": "37",
+    "type": "mono",
+    "phase_nodes": [
+      81
+    ]
+  },
+  "meter_38": {
+    "bus": "38",
+    "type": "mono",
+    "phase_nodes": [
+      82
+    ]
+  },
+  "meter_39": {
+    "bus": "39",
+    "type": "mono",
+    "phase_nodes": [
+      83
+    ]
+  },
+  "meter_4": {
+    "bus": "4",
+    "type": "mono",
+    "phase_nodes": [
+      17
+    ]
+  },
+  "meter_41": {
+    "bus": "41",
+    "type": "mono",
+    "phase_nodes": [
+      84
+    ]
+  },
+  "meter_42": {
+    "bus": "42",
+    "type": "mono",
+    "phase_nodes": [
+      85
+    ]
+  },
+  "meter_43": {
+    "bus": "43",
+    "type": "mono",
+    "phase_nodes": [
+      88
+    ]
+  },
+  "meter_45": {
+    "bus": "45",
+    "type": "mono",
+    "phase_nodes": [
+      92
+    ]
+  },
+  "meter_46": {
+    "bus": "46",
+    "type": "mono",
+    "phase_nodes": [
+      96
+    ]
+  },
+  "meter_47": {
+    "bus": "47",
+    "type": "tri",
+    "phase_nodes": [
+      93,
+      94,
+      95
+    ]
+  },
+  "meter_48": {
+    "bus": "48",
+    "type": "tri",
+    "phase_nodes": [
+      97,
+      98,
+      99
+    ]
+  },
+  "meter_49": {
+    "bus": "49",
+    "type": "tri",
+    "phase_nodes": [
+      100,
+      101,
+      102
+    ]
+  },
+  "meter_5": {
+    "bus": "5",
+    "type": "mono",
+    "phase_nodes": [
+      18
+    ]
+  },
+  "meter_50": {
+    "bus": "50",
+    "type": "mono",
+    "phase_nodes": [
+      105
+    ]
+  },
+  "meter_51": {
+    "bus": "51",
+    "type": "mono",
+    "phase_nodes": [
+      106
+    ]
+  },
+  "meter_52": {
+    "bus": "52",
+    "type": "mono",
+    "phase_nodes": [
+      112
+    ]
+  },
+  "meter_53": {
+    "bus": "53",
+    "type": "mono",
+    "phase_nodes": [
+      115
+    ]
+  },
+  "meter_55": {
+    "bus": "55",
+    "type": "tri",
+    "phase_nodes": [
+      121,
+      122,
+      123
+    ]
+  },
+  "meter_56": {
+    "bus": "56",
+    "type": "mono",
+    "phase_nodes": [
+      128
+    ]
+  },
+  "meter_58": {
+    "bus": "58",
+    "type": "mono",
+    "phase_nodes": [
+      130
+    ]
+  },
+  "meter_59": {
+    "bus": "59",
+    "type": "mono",
+    "phase_nodes": [
+      134
+    ]
+  },
+  "meter_6": {
+    "bus": "6",
+    "type": "mono",
+    "phase_nodes": [
+      19
+    ]
+  },
+  "meter_60": {
+    "bus": "60",
+    "type": "mono",
+    "phase_nodes": [
+      131
+    ]
+  },
+  "meter_62": {
+    "bus": "62",
+    "type": "mono",
+    "phase_nodes": [
+      140
+    ]
+  },
+  "meter_63": {
+    "bus": "63",
+    "type": "tri",
+    "phase_nodes": [
+      141,
+      142,
+      143
+    ]
+  },
+  "meter_64": {
+    "bus": "64",
+    "type": "mono",
+    "phase_nodes": [
+      145
+    ]
+  },
+  "meter_65": {
+    "bus": "65",
+    "type": "tri",
+    "phase_nodes": [
+      147,
+      148,
+      149
+    ]
+  },
+  "meter_66": {
+    "bus": "66",
+    "type": "mono",
+    "phase_nodes": [
+      152
+    ]
+  },
+  "meter_68": {
+    "bus": "68",
+    "type": "mono",
+    "phase_nodes": [
+      156
+    ]
+  },
+  "meter_69": {
+    "bus": "69",
+    "type": "mono",
+    "phase_nodes": [
+      163
+    ]
+  },
+  "meter_7": {
+    "bus": "7",
+    "type": "tri",
+    "phase_nodes": [
+      14,
+      15,
+      16
+    ]
+  },
+  "meter_70": {
+    "bus": "70",
+    "type": "mono",
+    "phase_nodes": [
+      164
+    ]
+  },
+  "meter_71": {
+    "bus": "71",
+    "type": "mono",
+    "phase_nodes": [
+      165
+    ]
+  },
+  "meter_73": {
+    "bus": "73",
+    "type": "mono",
+    "phase_nodes": [
+      166
+    ]
+  },
+  "meter_74": {
+    "bus": "74",
+    "type": "mono",
+    "phase_nodes": [
+      170
+    ]
+  },
+  "meter_75": {
+    "bus": "75",
+    "type": "mono",
+    "phase_nodes": [
+      171
+    ]
+  },
+  "meter_76": {
+    "bus": "76",
+    "type": "tri",
+    "phase_nodes": [
+      167,
+      168,
+      169
+    ]
+  },
+  "meter_77": {
+    "bus": "77",
+    "type": "mono",
+    "phase_nodes": [
+      173
+    ]
+  },
+  "meter_79": {
+    "bus": "79",
+    "type": "mono",
+    "phase_nodes": [
+      181
+    ]
+  },
+  "meter_80": {
+    "bus": "80",
+    "type": "tri",
+    "phase_nodes": [
+      184,
+      185,
+      186
+    ]
+  },
+  "meter_82": {
+    "bus": "82",
+    "type": "mono",
+    "phase_nodes": [
+      190
+    ]
+  },
+  "meter_83": {
+    "bus": "83",
+    "type": "mono",
+    "phase_nodes": [
+      196
+    ]
+  },
+  "meter_84": {
+    "bus": "84",
+    "type": "mono",
+    "phase_nodes": [
+      193
+    ]
+  },
+  "meter_85": {
+    "bus": "85",
+    "type": "mono",
+    "phase_nodes": [
+      197
+    ]
+  },
+  "meter_86": {
+    "bus": "86",
+    "type": "mono",
+    "phase_nodes": [
+      176
+    ]
+  },
+  "meter_87": {
+    "bus": "87",
+    "type": "tri",
+    "phase_nodes": [
+      198,
+      199,
+      200
+    ]
+  },
+  "meter_88": {
+    "bus": "88",
+    "type": "mono",
+    "phase_nodes": [
+      201
+    ]
+  },
+  "meter_9": {
+    "bus": "9",
+    "type": "mono",
+    "phase_nodes": [
+      24
+    ]
+  },
+  "meter_90": {
+    "bus": "90",
+    "type": "mono",
+    "phase_nodes": [
+      205
+    ]
+  },
+  "meter_92": {
+    "bus": "92",
+    "type": "mono",
+    "phase_nodes": [
+      209
+    ]
+  },
+  "meter_94": {
+    "bus": "94",
+    "type": "mono",
+    "phase_nodes": [
+      213
+    ]
+  },
+  "meter_95": {
+    "bus": "95",
+    "type": "mono",
+    "phase_nodes": [
+      215
+    ]
+  },
+  "meter_96": {
+    "bus": "96",
+    "type": "mono",
+    "phase_nodes": [
+      217
+    ]
+  },
+  "meter_98": {
+    "bus": "98",
+    "type": "mono",
+    "phase_nodes": [
+      218
+    ]
+  },
+  "meter_99": {
+    "bus": "99",
+    "type": "mono",
+    "phase_nodes": [
+      222
+    ]
+  }
+}

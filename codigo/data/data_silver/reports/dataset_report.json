@@ -1,0 +1,280 @@
+{
+  "contract_version": "v3.0",
+  "N_phi": 278,
+  "T": 24,
+  "F": 4,
+  "variables": [
+    "P_kW",
+    "Q_kVAR",
+    "V_pu",
+    "theta_deg"
+  ],
+  "checks": [
+    {
+      "name": "train shape",
+      "passed": true,
+      "detail": "shape=(1022, 24, 278, 4)"
+    },
+    {
+      "name": "train dtype",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "train sin NaN/Inf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "val shape",
+      "passed": true,
+      "detail": "shape=(219, 24, 278, 4)"
+    },
+    {
+      "name": "val dtype",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "val sin NaN/Inf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test shape",
+      "passed": true,
+      "detail": "shape=(219, 24, 278, 4)"
+    },
+    {
+      "name": "test dtype",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "test sin NaN/Inf",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Orden de variables",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Sin nodos fantasma (V=0)",
+      "passed": true,
+      "detail": "0 nodos con V≈0 de 278"
+    },
+    {
+      "name": "V en rango [0.8, 1.2]",
+      "passed": true,
+      "detail": "V medio ∈ [0.987, 1.041]"
+    },
+    {
+      "name": "C-THETA: θ en ±30° (ref. por fase)",
+      "passed": true,
+      "detail": "|θ|max=4.2° (clusters ±120° = FIX-2 no aplicado)"
+    },
+    {
+      "name": "C-THETA: σ_θ < 30°",
+      "passed": true,
+      "detail": "σ_θ=0.84°"
+    },
+    {
+      "name": "C-DYN: P varía en el tiempo (CV>2% en nodos con carga)",
+      "passed": true,
+      "detail": "CV mediano=0.1233 (P constante = bug QSTS v1.1)"
+    },
+    {
+      "name": "C-DYN: P varía entre días (CV diario > 0.5%)",
+      "passed": true,
+      "detail": "CV diario mediano=0.0283"
+    },
+    {
+      "name": "sigma > 0",
+      "passed": true,
+      "detail": "sigma=[1.7792162e+01 1.1118874e+01 1.6262555e-02 8.3345908e-01]"
+    },
+    {
+      "name": "V_pu μ ≈ 1.0",
+      "passed": true,
+      "detail": "μ_V=1.0164"
+    },
+    {
+      "name": "σ_θ del scaler < 30°",
+      "passed": true,
+      "detail": "σ_θ=0.83° (96° = clusters ±120°)"
+    },
+    {
+      "name": "C-NORM: Train mean ≈ 0 (|m|<0.05)",
+      "passed": true,
+      "detail": "mean=[1.03874149e-08 3.84779808e-09 5.54313635e-11 5.93977638e-10] (FIX-6: μ debe calcularse en float64)"
+    },
+    {
+      "name": "C-NORM: Train std ≈ 1 (0.9–1.1)",
+      "passed": true,
+      "detail": "std=[0.99999999 1.         1.         1.        ]"
+    },
+    {
+      "name": "C-GRUPOS: todo nodo de grupo tiene carga/PV",
+      "passed": true,
+      "detail": "0 nodos sin medidor dentro de grupos (FIX-3)"
+    },
+    {
+      "name": "C-GRUPOS: todo nodo de grupo tiene P≠0",
+      "passed": true,
+      "detail": "0 nodos de grupo con P=0 todo el año"
+    },
+    {
+      "name": "C-GRUPOS: type coherente con #fases",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "time_features dim0",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "time_features dim1=T",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "time_features dim2=6",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "time_features rango",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "timestamps presentes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edge_index shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edge_attr coherente",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "incidence shape",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "phase_identity one-hot",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "C-CONEX: grafo conexo (1 componente)",
+      "passed": true,
+      "detail": "1 componentes (islas → falta FIX-1: transformadores)"
+    },
+    {
+      "name": "C-FASE: sin nodos de fase sin su conductor",
+      "passed": true,
+      "detail": "0 nodos con V pero sin línea de su propia fase (fase 'flotante' sin cable)"
+    },
+    {
+      "name": "Transformadores en grafo",
+      "passed": true,
+      "detail": "0 aristas de transformador (modo real debe tenerlas)"
+    },
+    {
+      "name": "Tipo 0 (rama) presente",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "30 archivos",
+      "passed": true,
+      "detail": "encontrados=30"
+    },
+    {
+      "name": "Máscara shape[2]==Nφ",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Máscara binaria",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "val ≠ test",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "SHA-256 (51 archivos)",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "all_passed": true,
+  "n_checks": 42,
+  "n_passed": 42,
+  "sha256": {
+    "graph/adjacency_binary.npz": "0e0316b7d4a7d22c696ad6fa768aa32ef1c2e45c380bd282d4f0a9693576c59b",
+    "graph/adjacency_normalized.npz": "98834215c7a0680a849612ec6e1e81d107a247e25ba24d0323aab85ff55bc832",
+    "graph/edge_attributes.npz": "3d83081d4c5ad0a068c273abee6ed85e86d0b1f1f31bd6b368d2a2bffb6b4222",
+    "graph/edge_index.npz": "56de0cc33e084350f8c325948989e5752305335fd42839dc16f2daca27634926",
+    "graph/incidence_matrix.npz": "ea7d23ea5ac53901e62ea3b1d8f8d4f1f1d7b55bcf76e4f841317cee8e521098",
+    "graph/meter_groups.json": "91e4328cb51c053b7641d8fc9a3585bfe438385d9edfb802540e4ea7b546d25d",
+    "graph/phase_identity.npz": "2d8fbd5b0a291455e3452884a3d90b40f060ecc3736ee170d870f3d045644211",
+    "graph/phase_node_map.json": "18c6d8df1ed9d1fbeb289c9ce869d75588e631e3f8017a0a2f4b2f0845c58cd6",
+    "graph/topology_report.json": "132a8c207b8fa2adaf3fe0389b3c7bb711f4b45096f69f19bb25f4818cc9daad",
+    "masks/mask_rate10_seed123_test.npz": "ae673b0617def5afdd39ad35b8d2c88c3c0de98e94638cb6c407302fea5f2955",
+    "masks/mask_rate10_seed123_val.npz": "429db0f914a8d5fee1203a34f7823aae0ba9e69ecc59b015d24d64c223887189",
+    "masks/mask_rate10_seed2024_test.npz": "d2665c923ab2f8403517c76421cdaf04f364b580193479693c2b922968e4e26f",
+    "masks/mask_rate10_seed2024_val.npz": "fd4651ae7b10a4c71fd7a5af98031d3089842169b22763ee7f5d1844ac6a37bb",
+    "masks/mask_rate10_seed42_test.npz": "3c234d46ef59aad80333d4809355ac511d4b40c7ac42b92a35207c23286c8ca9",
+    "masks/mask_rate10_seed42_val.npz": "fc4448267545afa5a23fe1373d914d89a6a4cbbb8bdf3632e656a87cc70ba30d",
+    "masks/mask_rate10_seed456_test.npz": "9827199745ae1c408c925d321b4b5c24aedf993e03ee2ceaae68e19e741349ac",
+    "masks/mask_rate10_seed456_val.npz": "aff8723c423ed4128ecc44142af0a0007c2d5aa8ec5e1c3aa6f1809ca9bab1b4",
+    "masks/mask_rate10_seed789_test.npz": "9dfbedf8fbbc6f17ffce0e7c50e402242b33058d7d472c9945029a6bbb175f0f",
+    "masks/mask_rate10_seed789_val.npz": "fa8e415982d470351628c253d6361c72073b22ea0c8d4b0837961ba706662bec",
+    "masks/mask_rate30_seed123_test.npz": "1e83c9c4c01fef66ef92f888c5f5844c3d0d49d0235a41a2331538187e1f94ab",
+    "masks/mask_rate30_seed123_val.npz": "4b75641c0d9125b55923cafffae5a9b402e94ef250d589912eff6b6772c1d192",
+    "masks/mask_rate30_seed2024_test.npz": "14fb2732c83010e1e845a7900305e4dfd18c002a48ddfd4fd0f2176103af4b3a",
+    "masks/mask_rate30_seed2024_val.npz": "805011a1197feaf583435f85468325bfc911991ee0624890c35047a342025460",
+    "masks/mask_rate30_seed42_test.npz": "10f669d69682269f119e1d1d72c3c7bfe62dd477108bd98b7e7b1adf8d88daec",
+    "masks/mask_rate30_seed42_val.npz": "001a7bb031af09a141d1abad2f97d69f8d75bce8035887ac3faa3a923227724b",
+    "masks/mask_rate30_seed456_test.npz": "09041baf80b33d71c67e0d424a649a26159e39b4b0baab94363209320ff4d94b",
+    "masks/mask_rate30_seed456_val.npz": "32fba0a25e2ce02b96b1323e2fb33efb296afc9c4c19a400979047bf60dd9723",
+    "masks/mask_rate30_seed789_test.npz": "51d31b550857f872790a6bcf0d8d7d541109158a8e27fc62b2ab972981284c27",
+    "masks/mask_rate30_seed789_val.npz": "a3c235c89d28fdc22453daef97afa9550b518ce85e42051db94ae4f68bcae7e5",
+    "masks/mask_rate50_seed123_test.npz": "916fa046b97fdae755d71470d75888ae8dc49202643b6ff6f20e9dcecc573021",
+    "masks/mask_rate50_seed123_val.npz": "070b93d3d49abb2fac8ef8ec834c82c5ad25b752dd2b736ed2ddc4cb364f2b88",
+    "masks/mask_rate50_seed2024_test.npz": "27f17901b53fe956b9061e52951b08d1744bb6aa1389954222e1358948f373e5",
+    "masks/mask_rate50_seed2024_val.npz": "7d73d37e302dcce8e5536cfc8ed24fb58473050f4183a3dfa3fc354c0f497008",
+    "masks/mask_rate50_seed42_test.npz": "cae6dec5f68c102dc23cd389d63682a31b4f718c8702cc5602ee004a348613b4",
+    "masks/mask_rate50_seed42_val.npz": "90c68a8409d5df864a224354d330536b09022d7a2f3eaaf1d243afc982ff7e28",
+    "masks/mask_rate50_seed456_test.npz": "e5c0591efacd1e8699b5b247d03765df8bad51d826c8f8481ba418136467d362",
+    "masks/mask_rate50_seed456_val.npz": "3eb11970c95a20073e8554e359569ba2e8e70abe8a0e2c73bc41a49c94e9889d",
+    "masks/mask_rate50_seed789_test.npz": "e58914dd74bb369bc70589407a64e7571ff893b87ce59128eb258ef030281480",
+    "masks/mask_rate50_seed789_val.npz": "949489c64cbc3e410eb7b3534414d9a567654e4ca429018451d2e0b9b79fa99a",
+    "normalized/scaler.npz": "5946d6ed8eeb7927916a72cd71ff3abccbe0506fd0878856372656dbcd0b906e",
+    "normalized/test.npz": "c88d281da2571cc6bf694f6403dfa9bc79fd550f743acff87658521a15d1a4a8",
+    "normalized/train.npz": "a72ce49b24ffe67b371cc679e7fc44f90273d973ca7501ee281b52e2be6b761c",
+    "normalized/val.npz": "00959dbff0d6ffcaa2408546c42ef981fa9b22bac35cf44cfb56ae396a5c0afc",
+    "raw/ami_simulated_year.npz": "5740c3dbae73a2c6ce22b26c943709da60b78c0c0f94f89b8bc2f3762425cc67",
+    "raw/topology_context.json": "5f3c14d809f9f3e6b688c05c070dca41c7d8912a1b1944e9862ac6c0292d7ae0",
+    "snapshots/snapshots_all.npz": "8623bff64108a47a069a26dd1733c89cf46d4797ef8e986e4334003b5ebc7e5c",
+    "snapshots/snapshots_test.npz": "f9aeea8c4848c084730b4f06a83bf39b1b7a2691ff4ceeb4b1356f6ce8e2bc59",
+    "snapshots/snapshots_train.npz": "8f7420be2b518a151b348aaa6649edc02b3cbb461d5f78cd66079dd1117aa54e",
+    "snapshots/snapshots_val.npz": "ae66c0d00e91bf056d50092b65e2fa199ebdff5c1c573d21c8f2285cd74233dd",
+    "snapshots/split_report.json": "77425c0d249af29e087b8007b5d9e7f1e86cfde94da98d2a0aafa61527a34027",
+    "temporal/time_features.npz": "3a2cfe7691e3049b511a546730bbe191b088feefcdf0bc3bac90821b7ccdd716"
+  }
+}

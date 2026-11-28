@@ -1,0 +1,18 @@
+{
+  "N_phi": 278,
+  "N_meter": 85,
+  "N_buses": 132,
+  "E_line": 263,
+  "E_transformer": 12,
+  "E_branch_type0": 275,
+  "E_coupling": 217,
+  "E_delta": 7,
+  "E_total": 499,
+  "edge_index_shape": [
+    2,
+    998
+  ],
+  "n_meters_mono": 73,
+  "n_meters_bi": 1,
+  "n_meters_tri": 11
+}
